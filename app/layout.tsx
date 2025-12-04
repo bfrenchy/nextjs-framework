@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Framework",
   description: "An AI, automation, and data studio",
   icons: {
-    icon: "/logo.svg",
+    icon: "/logo.png",
   },
 };
 
